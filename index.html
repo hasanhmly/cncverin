@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Üretim Günlüğü</title>
+<meta name="theme-color" content="#0f1b2d">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,sans-serif;color:#e8eefc;
+  background:radial-gradient(900px 500px at 0% 0%,#1d4a8a55,transparent 60%),radial-gradient(700px 400px at 100% 100%,#0e7c7b33,transparent 60%),#0f1b2d;
+  background-attachment:fixed;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:56px 24px 40px}
+.marka{font-weight:900;font-size:34px;letter-spacing:.06em;color:#fff;display:flex;align-items:center;gap:12px}
+.marka i{display:inline-block;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#4f8cff,#2ec4b6)}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.08;letter-spacing:-.03em;margin:22px 0 14px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,#5b9bff,#2ed3c0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.alt{color:#a9b8d6;font-size:18px;line-height:1.5;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 34px}
+.chip{display:flex;align-items:center;gap:8px;padding:12px 16px;border-radius:12px;background:#ffffff0d;border:1px solid #ffffff1f;color:#fff;font-weight:600;font-size:15px}
+.chip svg{width:18px;height:18px;stroke:#6aa5ff}
+.kartlar{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.kart{display:block;text-decoration:none;color:#1b2740;background:#fff;border-radius:24px;padding:30px;box-shadow:0 20px 50px #00000040;transition:transform .15s,box-shadow .15s}
+.kart:hover{transform:translateY(-4px);box-shadow:0 26px 60px #00000055}
+.ikon{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;margin-bottom:22px}
+.ikon svg{width:30px;height:30px}
+.mavi .ikon{background:#e3ecff}.mavi .ikon svg{stroke:#2f62d6}.mavi .ac{color:#2f62d6}.mavi li svg{stroke:#2f62d6}
+.yesil .ikon{background:#dcf3ec}.yesil .ikon svg{stroke:#1c9a7c}.yesil .ac{color:#1c9a7c}.yesil li svg{stroke:#1c9a7c}
+.kart h2{font-size:26px;letter-spacing:-.02em;font-weight:800;margin-bottom:10px}
+.kart p{color:#667391;font-size:16px;line-height:1.45;margin-bottom:18px}
+.kart ul{list-style:none;padding:0;display:grid;gap:12px;margin-bottom:22px}
+.kart li{display:flex;align-items:center;gap:10px;font-size:16px;color:#2a3856}
+.kart li svg{width:20px;height:20px;flex:none}
+.ac{font-weight:800;font-size:17px}
+.not{margin-top:28px;color:#7f93b8;font-size:15px;line-height:1.6}
+.not a{color:#8db6ff;text-decoration:none;font-weight:600}
+.not a:hover{text-decoration:underline}
+@media(max-width:760px){.kartlar{grid-template-columns:1fr}.wrap{padding-top:36px}.marka{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="marka"><i></i>ÜRETİM</div>
+  <h1>Günlük üretim kaydı <em>tek yerde</em></h1>
+  <p class="alt">Sünger kesim ve plaka CNC makinelerinde yapılan işi her gün kaydedin. Haftalık ve aylık raporlar, grafikler ve PDF çıktısı hazır.</p>
+
+  <div class="chips">
+    <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>Günlük kayıt</div>
+    <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Haftalık ve aylık rapor</div>
+    <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF rapor</div>
+  </div>
+
+  <div class="kartlar">
+    <a class="kart mavi" href="/sunger">
+      <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+      <h2>Sünger Kesim</h2>
+      <p>CNC kesim ve dilimleme işlerinin günlük kaydı.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>Sünger kodu, dansite ve blok ölçüsü</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>Ürün kodu, dilim kalınlığı, adet</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>Kesilen m³ ve süre raporları</li>
+      </ul>
+      <span class="ac">Aç →</span>
+    </a>
+
+    <a class="kart yesil" href="/plaka">
+      <div class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <h2>Plaka CNC</h2>
+      <p>Raptor ve KDT makinelerinde MDF ve kontra işleri.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>Makine, malzeme ve plaka sayısı</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>İşlenen ürün ve adet</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>Makine ve malzeme bazlı raporlar</li>
+      </ul>
+      <span class="ac">Aç →</span>
+    </a>
+  </div>
+
+  <p class="not">Kayıt girişi şifresizdir. Raporlar ve fiyatlar için iki ekrandan birinde <a href="/sunger#raporlar">Yönetici girişi</a> yapın.</p>
+</div>
+</body>
+</html>

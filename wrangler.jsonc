@@ -1,0 +1,19 @@
+{
+  "name": "cncverin",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/sunger", "/plaka"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kesim",
+      "database_id": "9af33223-2e39-465a-abb6-36ca97bf6c93"
+    }
+  ],
+  "keep_vars": true
+}

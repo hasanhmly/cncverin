@@ -1,0 +1,7 @@
+{
+  "name": "cncverin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sünger kesim ve plaka CNC günlük kayıt sitesi (Cloudflare Workers + D1)"
+}
